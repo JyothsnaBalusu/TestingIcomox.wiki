@@ -17,7 +17,7 @@ See [product brief](../blob/master/board_design/iCOMOX_June_17_2Page%20Version.p
 [![](https://github.com/JyothsnaBalusu/TestingIcomox/blob/master/images/iCOMOX-video-img1.png)](https://www.youtube.com/watch?v=3swfsnCN0no)
 
 ### Video
-{{#ev:youtube|https://www.youtube.com/watch?v=3swfsnCN0no}}
+[![](http://img.youtube.com/vi/3swfsnCN0no/0.jpg)](http://www.youtube.com/watch?v=3swfsnCN0no "iCOMOX")
 
 ### Featured Products
 [Analog Devices ADuCM4050](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
