@@ -16,6 +16,9 @@ See [product brief](../blob/master/board_design/iCOMOX_June_17_2Page%20Version.p
 ### Video
 [![](https://github.com/JyothsnaBalusu/TestingIcomox/blob/master/images/iCOMOX-video-img1.png)](https://www.youtube.com/watch?v=3swfsnCN0no)
 
+### Video
+<embedvideo service="youtube">https://www.youtube.com/watch?v=3swfsnCN0no</embedvideo>
+
 ### Featured Products
 [Analog Devices ADuCM4050](https://www.arrow.com/en/products/search?cat=&q=ADuCM4050&r=true): Ultra low power ARM® Cortex®-M4F MCU with integrated power management  
 [Analog Devices ADXL356](https://www.arrow.com/en/products/search?cat=&q=ADXL356&r=true): 3-axis accelerometer serves as a vibration sensor  
